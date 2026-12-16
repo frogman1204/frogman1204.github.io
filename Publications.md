@@ -13,15 +13,13 @@ permalink: /publications/
 ### JOURNAL
 * [J4]. <u><strong>[Yongkyun Kim]</strong></u>, [byungju lee]. <u>"TBD"</u> *IEEE Transactions on wireless communication, 2027*.
 * [J3]. <u><strong>[Yongkyun Kim]</strong></u>, , ,[byungju lee]. <u>"TBD"</u> *IEEE Transactions on vehicle technology, 2027*.
+* [J2]. [Hunseok Yun], <u><strong>[Yongkyun Kim]</strong></u>, [byungju lee]. <u>"TBD"</u> *MDPI, 2026*.
+* [J1]. [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [byungju lee]. <u>"TBD"</u> *MDPI, 2026*.
 
 ### CONFERENCE
 * [C10] <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [Hunseok Yun], [byungju lee]. <u>"TBD"</u> *2026 IEEE Global Communications Conference (GLOBECOM 2027)*.
 * [C9] [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [Hunseok Yun], [Byungju Lee]. <u>"TBD"</u> *IEEE Vehicular Technology Conference (VTC Fall 2027).*
 ## 2026
-
-### JOURNAL
-* [J2]. [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [byungju lee]. <u>"TBD"</u> *MDPI, 2026*.
-* [J1]. [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [byungju lee]. <u>"TBD"</u> *MDPI, 2026*.
 
 ### CONFERENCE
 * [C8] <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [Hunseok Yun], [byungju lee]. <u>"Finite Blocklength RSMA with Ambient Backscatter for V2X Communications"</u> *2026 IEEE Global Communications Conference Workshop (GLOBECOM WORKSHOP 2026)*.
