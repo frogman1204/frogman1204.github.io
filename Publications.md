@@ -11,14 +11,16 @@ permalink: /publications/
 ## 2027
 
 ### JOURNAL
-* [J4]. <u><strong>[Yongkyun Kim]</strong></u>, [byungju lee]. <u>"TBD"</u> *IEEE Transactions on wireless communication, 2027*.
-* [J3]. <u><strong>[Yongkyun Kim]</strong></u>, , ,[byungju lee]. <u>"TBD"</u> *IEEE Transactions on vehicle technology, 2027*.
+* [J4]. <u><strong>[Yongkyun Kim]</strong></u>, [byungju lee]. <u>"Rate-Splitting Multiple Access for Short-Packet Communication in Satellite Terrestrial Integrated Networks"</u> *IEEE Transactions on wireless communication, 2027*.
+* [J3]. <u><strong>[Yongkyun Kim]</strong></u>, [byungju lee]. <u>"RSMA-OFDM with Ambient Backscatter for V2X Communications"</u> *IEEE Transactions on vehicle technology, 2027*.
 * [J2]. [Hunseok Yun], <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [byungju lee]. <u>"TBD"</u> *MDPI, 2026*.
-* [J1]. [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [Hunseok Yun], [byungju lee]. <u>"TBD"</u> *MDPI, 2026*.
+* [J1]. [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [Hunseok Yun], [byungju lee]. <u>"Localization-Aware Placement of Ground Monitoring Stations for LEO-to-GEO Satellite Interference"</u> *MDPI, 2026*.
 
 ### CONFERENCE
-* [C10] <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [Hunseok Yun], [byungju lee]. <u>"TBD"</u> *2026 IEEE Global Communications Conference (GLOBECOM 2027)*.
-* [C9] [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [Hunseok Yun], [Byungju Lee]. <u>"TBD"</u> *IEEE Vehicular Technology Conference (VTC Fall 2027).*
+* [C11] [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [Hunseok Yun], [Byungju Lee]. <u>"TBD"</u> *IEEE Vehicular Technology Conference (VTC Fall 2027).*
+* [C10] <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [Hunseok Yun], [byungju lee]. <u>"Rate-Splitting Multiple Access for Short-Packet Communication in Satellite Terrestrial Integrated Networks"</u> *2026 IEEE Global Communications Conference (GLOBECOM 2027)*.
+* [C9] <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [Byungju Lee]. <u>"Rate-Splitting Multiple Access for Short-Packet Communication in Satellite Terrestrial Integrated Networks"</u> *The Korean Institute of Communications and Information Sciences (KICS Winter Conference 2027).*
+
 ## 2026
 
 ### CONFERENCE
