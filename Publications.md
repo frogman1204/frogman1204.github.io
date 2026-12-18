@@ -18,7 +18,7 @@ permalink: /publications/
 
 ### CONFERENCE
 * [C11] [Jongbeom Lee], <u><strong>[Yongkyun Kim]</strong></u>, [Hunseok Yun], [Byungju Lee]. <u>"TBD"</u> *IEEE Vehicular Technology Conference (VTC Fall 2027).*
-* [C10] <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [Hunseok Yun], [byungju lee]. <u>"Rate-Splitting Multiple Access for Short-Packet Communication in Satellite Terrestrial Integrated Networks"</u> *2026 IEEE Global Communications Conference (GLOBECOM 2027)*.
+* [C10] <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [Hunseok Yun], [byungju lee]. <u>"Rate-Splitting Multiple Access for Short-Packet Communication in Satellite Terrestrial Integrated Networks"</u> *2027 IEEE International Conference on Communications Workshop (ICC WORKSHOP 2027)*.
 * [C9] <u><strong>[Yongkyun Kim]</strong></u>, [Jongbeom Lee], [Byungju Lee]. <u>"Rate-Splitting Multiple Access for Short-Packet Communication in Satellite Terrestrial Integrated Networks"</u> *The Korean Institute of Communications and Information Sciences (KICS Winter Conference 2027).*
 
 ## 2026
